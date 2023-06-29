@@ -1,5 +1,5 @@
 # Home
-- [Roadmap](/wiki/roadmap)
+- [Roadmap](/wiki/Roadmap)
 
 # How to Contribute?
 ## Contributing to Helm Docs
