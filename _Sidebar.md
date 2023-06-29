@@ -1,7 +1,6 @@
-# Home
 - [Roadmap](wiki/Roadmap)
 
-# How to Contribute?
+<!-- # How to Contribute?
 ## Contributing to Helm Docs
 - [Contributing Overview](wiki/contributing/overview)
 - [How to Contribute Code](wiki/contributing/how-to-contribute-code)
@@ -15,4 +14,4 @@
 - [Triaging GitHub Issues](wiki/contributing/triaging-github-issues) 
 - [How to Label an Issue](wiki/contributing/labeling-github-issues)
 - [Managing Pull Requests](wiki/contributing/managing-pull-requests)
-
+-->
