@@ -1,1 +1,1 @@
-Helm Docs • [Contributor Guide](wiki/contributing/overview) • [Getting Started](wiki/getting-started) • [Home](/wiki/home)
+Helm Docs • [Home](home) • [Roadmap](Roadmap)
